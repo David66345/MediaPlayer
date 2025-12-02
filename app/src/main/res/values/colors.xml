@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="azul_verde">#088395</color>
+    <color name="morado">#8CABFF</color>
+    <color name="yellow">#F2F7A1</color>
+</resources>
